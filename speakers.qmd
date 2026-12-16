@@ -114,6 +114,14 @@ The full keynote line-up for 2027 is being assembled. The following speakers hav
 :::
 
 ::: {.person-card}
+![](assets/speakers/christoph-schneider.jpg){.person-photo}
+
+### Christoph Schneider
+<p class="role">Confirmed speaker</p>
+<p class="affiliation">University of Zurich</p>
+:::
+
+::: {.person-card}
 ![](assets/speakers/mark-tibbitt.jpg){.person-photo}
 
 ### Mark Tibbitt
