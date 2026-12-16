@@ -35,11 +35,15 @@ for line in prog.splitlines():
     if ribbon:
         entry += f" ({text(ribbon.group(1))})"
     lines.append(entry)
-    for li in re.findall(r"<li>(.*?)</li>", ev_wo):
+    for li in re.findall(r"<li[^>]*>(.*?)</li>", ev_wo):
         who = re.search(r'<span class="who">(.*?)</span>', li)
         talk = re.search(r'<span class="talk[^"]*">(.*?)</span>', li)
+        ln = re.search(r'<span class="len">(.*?)</span>', li)
         if who:
-            lines.append(f"  - {text(who.group(1))}: {text(talk.group(1)) if talk else ''}".rstrip(": "))
+            entry = f"  - {text(who.group(1))}: {text(talk.group(1)) if talk else ''}".rstrip(": ")
+            if ln:
+                entry += f" ({text(ln.group(1))} min)".replace(" min min)", " min)")
+            lines.append(entry)
         else:
             lines.append(f"  - {text(li)}")
 

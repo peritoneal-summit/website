@@ -5,7 +5,7 @@ toc: false
 
 ## Confirmed speakers
 
-The full keynote line-up for 2027 is being assembled. The following speakers have confirmed their participation so far:
+The full speaker line-up for 2027 is being assembled. The following speakers have confirmed their participation so far:
 
 ::: {.people-grid}
 

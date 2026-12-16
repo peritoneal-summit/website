@@ -331,6 +331,24 @@ a:hover {
   font-style: italic;
 }
 
+/* talk length tag ("20+5", "25 min") */
+.schedule .event .talks .len {
+  display: inline-block;
+  margin-left: 0.3rem;
+  padding: 0 0.4rem;
+  border: 1px solid #e3e6e8;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  color: #6b7378;
+  white-space: nowrap;
+}
+
+.schedule .event .talks .open .who,
+.schedule .event .talks .discussion {
+  color: #6b7378;
+  font-weight: 600;
+}
+
 /* rubber-stamp badge on a price card ("Limited availability") */
 .price-card.has-stamp {
   position: relative;
