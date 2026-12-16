@@ -36,16 +36,15 @@ for line in prog.splitlines():
         entry += f" ({text(ribbon.group(1))})"
     lines.append(entry)
     for li in re.findall(r"<li[^>]*>(.*?)</li>", ev_wo):
+        tm = re.search(r'<span class="t">(.*?)</span>', li)
+        li = re.sub(r'<span class="t">.*?</span>', "", li)
         who = re.search(r'<span class="who">(.*?)</span>', li)
         talk = re.search(r'<span class="talk[^"]*">(.*?)</span>', li)
-        ln = re.search(r'<span class="len">(.*?)</span>', li)
+        pre = f"{text(tm.group(1))} " if tm else ""
         if who:
-            entry = f"  - {text(who.group(1))}: {text(talk.group(1)) if talk else ''}".rstrip(": ")
-            if ln:
-                entry += f" ({text(ln.group(1))} min)".replace(" min min)", " min)")
-            lines.append(entry)
+            lines.append(f"  - {pre}{text(who.group(1))}: {text(talk.group(1)) if talk else ''}".rstrip(": "))
         else:
-            lines.append(f"  - {text(li)}")
+            lines.append(f"  - {pre}{text(li)}")
 
 lines += ["", "# Speakers and organizers", ""]
 spk = (root / "speakers.qmd").read_text(encoding="utf-8")

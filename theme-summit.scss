@@ -331,16 +331,12 @@ a:hover {
   font-style: italic;
 }
 
-/* talk length tag ("20+5", "25 min") */
-.schedule .event .talks .len {
+/* per-talk clock time ("14:00–14:25") */
+.schedule .event .talks .t {
   display: inline-block;
-  margin-left: 0.3rem;
-  padding: 0 0.4rem;
-  border: 1px solid #e3e6e8;
-  border-radius: 999px;
-  font-size: 0.75rem;
+  min-width: 6.2rem;
   color: #6b7378;
-  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
 
 .schedule .event .talks .open .who,

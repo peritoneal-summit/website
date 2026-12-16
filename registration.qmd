@@ -163,7 +163,7 @@ Abstract (max. 500 words):
 - Biomaterials, surgical mesh, and adhesion prevention
 - Translational and clinical studies
 
-**Format.** Talks selected from abstracts are either **20 + 5 min** (talk + questions) or short talks of **10 + 2 min**; the committee decides the length based on the abstract and how it fits the program, not on career stage. All other abstracts are presented in the poster session. See the [program](program.qmd) for where the open spots are.
+**Format.** Talks selected from abstracts are short talks of **10 min + 2 min questions**. The committee selects them based on the abstract and how it fits the program, not on career stage. All other abstracts are presented in the poster session. See the [program](program.qmd) for where the short talks are.
 
 **Awards.** Best-poster and best-talk awards will be granted, as they were at the 2025 Summit. Students and early-career researchers are especially encouraged to submit.
 
