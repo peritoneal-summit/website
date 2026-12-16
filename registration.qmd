@@ -5,7 +5,7 @@ aliases:
   - abstracts.html
 ---
 
-**Registration is open** — registration and payment run through the ETH Zürich event registration platform. **Abstract submission is open** until **15 June 2027**. We accept abstracts on a rolling basis: the committee meets every 2–3 months and selects talks as it goes, so submit early.
+**Registration is open** — registration and payment run through the ETH Zürich event registration platform. **Abstract submission is open** until **15 June 2027**. We accept abstracts on a rolling basis: the committee meets every 2–3 months and selects talks as it goes, so submit early. Talk slots are limited and may fill before the deadline — check the [program](program.qmd) for open slots; posters can be submitted until the deadline.
 
 ::: {.reg-actions}
 [Register now →](https://ethzurich.eventsair.com/2nd-perit-summit/regi/Site/Register){.btn .btn-primary .btn-lg} [Submit an abstract](#abstract){.btn .btn-primary .btn-lg data-bs-toggle="modal" data-bs-target="#abstract-modal" role="button"}
@@ -23,7 +23,7 @@ The Peritoneal Summit is kept deliberately intimate — **around 90 participants
 | Date | Milestone |
 |---|---|
 | **Now open** | Registration · abstract submission (rolling — the committee selects every 2–3 months) |
-| **15 June 2027** | Abstract submission deadline · early-bird registration closes |
+| **15 June 2027** | Abstract submission deadline (talk slots are limited and may fill earlier — check the [program](program.qmd) for open slots; posters can be submitted until the deadline) · early-bird registration closes |
 | **Early July 2027** | Final abstract decisions |
 | **Mid-August 2027** | Accommodation booking deadline — limited rooms at the venue, book early |
 | **Until the conference** | Regular registration remains open, subject to capacity |
@@ -99,7 +99,7 @@ The General Terms and Conditions are shown on the [registration platform](https:
 ```
 
 ::: {.modal-body}
-Deadline **15 June 2027** · rolling acceptance — the committee selects every 2–3 months, so submit early. Submitting an abstract does not register you — please [register](https://ethzurich.eventsair.com/2nd-perit-summit/regi/Site/Register) separately.
+Deadline **15 June 2027** · rolling acceptance — the committee selects every 2–3 months, so submit early. Talk slots may fill before the deadline (see the [program](program.qmd)); posters are accepted until the deadline. Submitting an abstract does not register you — please [register](https://ethzurich.eventsair.com/2nd-perit-summit/regi/Site/Register) separately.
 
 ```{=html}
 <div class="abstract-form">
